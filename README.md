@@ -40,7 +40,7 @@ Devin Desktop 的原始英文资源、完整 bundle 和安装包属于厂商专�
 需要 Node.js 和 npm。
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/momotity/devin-zh-cn.git
 cd devin-zh-cn
 npm install
 ```
