@@ -1,0 +1,10 @@
+node_modules/
+*.log
+*.tmp
+.DS_Store
+# Never commit locally extracted proprietary resources or patched bundles.
+devin-*-flat.json
+devin-translation*.json
+devin-review*.json
+chunk-entry-host-standalone-*.js
+!dist/
